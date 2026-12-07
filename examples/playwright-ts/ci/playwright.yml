@@ -1,0 +1,54 @@
+# Example GitHub Actions workflow for this folder.
+# It lives in ci/ on purpose so it does not run in this prep repo.
+# To use it in your own repo, copy it to .github/workflows/playwright.yml
+# and change `working-directory` to wherever package.json sits (or remove it if at the root).
+name: Playwright tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: examples/playwright-ts
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+          cache-dependency-path: examples/playwright-ts/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium and its OS libraries
+        run: npx playwright install --with-deps chromium
+
+      - name: Run tests
+        run: npx playwright test
+        env:
+          CI: 'true'
+
+      - name: Upload HTML report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: examples/playwright-ts/playwright-report/
+          retention-days: 14
+
+      - name: Upload traces and screenshots of failures
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-results
+          path: examples/playwright-ts/test-results/
+          retention-days: 14

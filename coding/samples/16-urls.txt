@@ -1,0 +1,7 @@
+# Paths starting with "/" are served by the built-in local demo server.
+/health
+/old-health
+/missing
+/error
+/slow
+not-a-valid-url

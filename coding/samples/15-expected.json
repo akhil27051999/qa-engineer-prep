@@ -1,0 +1,12 @@
+{
+  "id": "ord-1001",
+  "createdAt": "2026-03-01T10:00:00Z",
+  "status": "paid",
+  "customer": { "id": 77, "email": "ana@example.com", "tier": "gold" },
+  "items": [
+    { "id": "li-1", "sku": "BOOK-01", "qty": 2, "price": 12.5 },
+    { "id": "li-2", "sku": "PEN-07", "qty": 1, "price": 3 }
+  ],
+  "total": 28,
+  "meta": { "requestId": "req-aaa", "serverRegion": "eu-1", "apiVersion": "2" }
+}

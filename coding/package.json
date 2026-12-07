@@ -1,0 +1,16 @@
+{
+  "name": "qa-engineer-prep-coding",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SDET coding-round tasks with runnable TypeScript solutions and node:test tests",
+  "type": "module",
+  "scripts": {
+    "test": "tsx --test solutions/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "array": [1, [2, [3, [4]]], [], 5],
+  "object": {
+    "orderId": "ord-1001",
+    "customer": { "name": "Ana Lima", "address": { "city": "Springfield", "zip": "12345" } },
+    "items": [
+      { "sku": "BOOK-01", "qty": 2 },
+      { "sku": "PEN-07", "qty": 1 }
+    ],
+    "coupons": [],
+    "paid": false
+  }
+}

@@ -1,0 +1,4 @@
+[
+  { "name": "recovers on third attempt", "failTimes": 2, "retries": 3, "baseDelayMs": 100 },
+  { "name": "outage longer than the retry budget", "failTimes": 5, "retries": 2, "baseDelayMs": 50 }
+]

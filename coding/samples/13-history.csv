@@ -1,0 +1,21 @@
+run_id,commit,test,status
+101,a1f3c9e,login > valid user can log in,pass
+101,a1f3c9e,cart > remove item,fail
+101,a1f3c9e,cart > checkout total includes tax,fail
+101,a1f3c9e,search > filters by price,pass
+102,a1f3c9e,login > valid user can log in,pass
+102,a1f3c9e,cart > remove item,pass
+102,a1f3c9e,cart > checkout total includes tax,fail
+102,a1f3c9e,search > filters by price,pass
+103,b7d2e41,login > valid user can log in,pass
+103,b7d2e41,cart > remove item,fail
+103,b7d2e41,cart > checkout total includes tax,pass
+103,b7d2e41,search > filters by price,fail
+104,b7d2e41,login > valid user can log in,pass
+104,b7d2e41,cart > remove item,pass
+104,b7d2e41,cart > checkout total includes tax,pass
+104,b7d2e41,search > filters by price,skip
+105,c0e88aa,login > valid user can log in,pass
+105,c0e88aa,cart > remove item,pass
+105,c0e88aa,search > filters by price,pass
+106,c0e88aa,search > filters by price,fail
