@@ -1,0 +1,11 @@
+{
+  "tests": [
+    { "suite": "login", "name": "valid user can log in", "attempts": [{ "status": "passed", "durationMs": 1200 }] },
+    { "suite": "login", "name": "locked user sees error", "attempts": [{ "status": "passed", "durationMs": 800 }] },
+    { "suite": "login", "name": "password reset email", "attempts": [{ "status": "skipped", "durationMs": 0 }] },
+    { "suite": "cart", "name": "add item updates badge", "attempts": [{ "status": "passed", "durationMs": 1100 }] },
+    { "suite": "cart", "name": "remove item", "attempts": [{ "status": "failed", "durationMs": 2000 }, { "status": "passed", "durationMs": 900 }] },
+    { "suite": "cart", "name": "checkout total includes tax", "attempts": [{ "status": "failed", "durationMs": 1300 }, { "status": "failed", "durationMs": 1250 }] },
+    { "suite": "cart", "name": "empty cart message", "attempts": [{ "status": "passed", "durationMs": 400 }] }
+  ]
+}

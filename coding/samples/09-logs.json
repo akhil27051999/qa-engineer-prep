@@ -1,0 +1,11 @@
+{
+  "api": [
+    { "ts": "2026-03-01T10:00:01.000Z", "source": "api", "msg": "POST /orders 201" },
+    { "ts": "2026-03-01T10:00:04.500Z", "source": "api", "msg": "GET /orders/42 200" },
+    { "ts": "2026-03-01T10:00:09.000Z", "source": "api", "msg": "GET /orders/42 500" }
+  ],
+  "worker": [
+    { "ts": "2026-03-01T10:00:02.250Z", "source": "worker", "msg": "order 42 queued" },
+    { "ts": "2026-03-01T10:00:08.900Z", "source": "worker", "msg": "order 42 payment timeout" }
+  ]
+}
