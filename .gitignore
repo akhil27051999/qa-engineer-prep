@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+.cache/
+__pycache__/
+.venv/
+*.log.tmp
